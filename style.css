@@ -1,0 +1,228 @@
+body {
+  margin: 0;
+}
+.parent {
+  width: 800px;
+  background-color: green;
+  overflow: hidden;
+}
+.full {
+  padding-bottom: 15px;
+  padding-top: 15px;
+  text-align: center;
+  background-color: #999;
+  float: left;
+  margin-left: 15px;
+  margin-top: 15px;
+  width: calc(800px - 30px);
+}
+.clear {
+  clear: both;
+}
+.width-1 div {
+  padding-bottom: 15px;
+  padding-top: 15px;
+  text-align: center;
+  background-color: #999;
+  float: left;
+  margin-left: 15px;
+  margin-top: 15px;
+  width: calc((800px - 60px) / 3);
+  display: inline;
+}
+.width-2 div {
+  padding-bottom: 15px;
+  padding-top: 15px;
+  text-align: center;
+  background-color: #999;
+  float: left;
+  margin-left: 15px;
+  margin-top: 15px;
+  width: calc((800px - 45px) / 2);
+  display: inline;
+}
+.width-3 div {
+  padding-bottom: 15px;
+  padding-top: 15px;
+  text-align: center;
+  background-color: #999;
+  float: left;
+  margin-left: 15px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  width: calc((800px - 75px) / 4);
+  display: inline;
+}
+#prg_2 {
+  margin: 20px auto;
+  width: 300px;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 20px;
+  color: black;
+}
+.normal {
+  background-color: #999;
+}
+.one {
+  background-color: rgba(153, 153, 153, 0.1);
+}
+.tow {
+  background-color: #999;
+  opacity: 0.1;
+}
+.parent-posi {
+  position: relative;
+  margin-bottom: 150px;
+}
+#posi {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+}
+.green {
+  background-color: green;
+  z-index: 3;
+  top: 30px;
+  left: 30px;
+}
+.red {
+  background-color: red;
+  z-index: 4;
+  top: 40px;
+  left: 40px;
+}
+.blue {
+  background-color: blue;
+  z-index: 2;
+  top: 20px;
+  left: 20px;
+}
+.black {
+  background-color: black;
+  z-index: 1;
+  top: 30px;
+  left: 20px;
+}
+.clear-posi {
+  clear: both;
+}
+.parent-posi-2 {
+  width: 400px;
+  background-color: #eee;
+  margin: auto;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+  text-align: center;
+  border-top: 2px solid red;
+  border-bottom: 2px solid red;
+  border-left: 2px solid blue;
+  border-right: 2px solid blue;
+  margin-bottom: 20px;
+}
+.parent-posi-2 span {
+  position: absolute;
+  background-color: blue;
+  text-align: center;
+  color: white;
+  width: 30px;
+  height: 20px;
+}
+.top-left {
+  top: -10px;
+  left: -15px;
+  border-right: 2px solid red;
+}
+.bottom-left {
+  bottom: -10px;
+  left: -15px;
+  border-right: 2px solid red;
+}
+.top-right {
+  top: -10px;
+  right: -15px;
+  border-left: 2px solid red;
+}
+.bottom-right {
+  bottom: -10px;
+  right: -15px;
+  border-left: 2px solid red;
+}
+.parent-ul {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 400px;
+  margin: auto;
+}
+ul #li-1 {
+  background-color: #ddd;
+  margin: 15px;
+  list-style: none;
+  padding: 10px;
+}
+ul #li-1 ol li {
+  background-color: #eee;
+  margin-bottom: 5px;
+  padding: 5px 10px;
+}
+ul #li-1 ol {
+  margin-top: 10px;
+  padding-left: 35px;
+}
+
+.order-l li {
+  list-style: inside;
+  list-style-type: circle;
+  background-color: #eee;
+  margin-bottom: 5px;
+  padding: 5px 10px;
+}
+.order-l {
+  margin-top: 10px;
+  margin-left: 0;
+  padding-left: 0;
+}
+/* ################### */
+table {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 700px;
+  margin: auto;
+  border-bottom: 2px solid green;
+  margin-bottom: 30px;
+}
+img {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 60px;
+}
+table td {
+  background-color: #ddd;
+  border: 0px solid;
+  border-collapse: collapse;
+}
+.head td {
+  background-color: rgba(19, 18, 18, 0.747);
+  color: white;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  font-weight: bold;
+}
+caption {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.but-1 {
+  background-color: blue;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+}
+.but-2 {
+  background-color: red;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+}
